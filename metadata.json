@@ -1,0 +1,6 @@
+{
+  "name": "PlaceMux - Task 2 Data Profiling & Audit",
+  "description": "Pre-Project Data Profiling & Data Quality Audit for PlaceMux Industry Immersion Phase 1",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

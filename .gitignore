@@ -1,0 +1,30 @@
+node_modules/
+dist/
+.env
+*.env
+.env.local
+.env.*.local
+.DS_Store
+*.local
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Raw Datasets (Do NOT commit raw datasets)
+data/*.csv
+data/*.xlsx
+data/*.xls
+data/*.json
+placemux-phase-1-task-2-data-profiling-audit/data/*.csv
+placemux-phase-1-task-2-data-profiling-audit/data/*.xlsx
+placemux-phase-1-task-2-data-profiling-audit/data/*.xls
+placemux-phase-1-task-2-data-profiling-audit/data/*.json
+
+# Keep gitkeeps
+!data/.gitkeep
+!outputs/.gitkeep
+!placemux-phase-1-task-2-data-profiling-audit/data/.gitkeep
+!placemux-phase-1-task-2-data-profiling-audit/outputs/.gitkeep
